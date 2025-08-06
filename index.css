@@ -1,0 +1,24 @@
+/* index.css */
+.form-container {
+  width: 300px;
+  margin: 80px auto;
+  padding: 20px;
+  background: #f4f4f4;
+  text-align: center;
+  border-radius: 8px;
+}
+
+input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
